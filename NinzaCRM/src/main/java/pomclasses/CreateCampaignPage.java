@@ -1,0 +1,59 @@
+package pomclasses;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.support.FindBy;
+import org.openqa.selenium.support.PageFactory;
+
+public class CreateCampaignPage {
+	
+	public CreateCampaignPage(WebDriver driver) {
+  PageFactory.initElements(driver, this);
+}
+	@FindBy(name= "campaignName")
+	private WebElement campaignname;
+	
+	@FindBy(name= "campaignStatus")
+	private WebElement campaignStatus;
+	
+	@FindBy(name= "targetSize")
+	private WebElement targetSize;
+	
+	@FindBy(name= "expectedCloseDate")
+	private WebElement expectedDate;
+	
+	
+	@FindBy(xpath="//button[text()='Create Campaign']")
+	private WebElement createcampaignbtn;
+
+
+	public WebElement getCampaignname() {
+		return campaignname;
+	}
+
+
+	public WebElement getCampaignStatus() {
+		return campaignStatus;
+	}
+
+
+	public WebElement getTargetSize() {
+		return targetSize;
+	}
+
+
+	public WebElement getExpectedDate() {
+		return expectedDate;
+	}
+
+
+	public WebElement getCreatecampaignbtn() {
+		return createcampaignbtn;
+	}
+}
+	
+	
+	
+	
+	
+
